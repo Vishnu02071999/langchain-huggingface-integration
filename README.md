@@ -15,6 +15,7 @@ Simple and beginner-friendly implementation
 
 # Code Example
 from langchain_huggingface import ChatHuggingFace, HuggingFaceEndpoint
+
 from dotenv import load_dotenv
 
 load_dotenv()
@@ -27,6 +28,7 @@ llm = HuggingFaceEndpoint(
 model = ChatHuggingFace(llm=llm)
 
 result = model.invoke("What is the capital of India?")
+
 print(result.content)
 
 # Prerequisites
